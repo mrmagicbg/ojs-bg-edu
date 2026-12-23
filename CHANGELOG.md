@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) 
 ## [Unreleased]
 ### Changed
 - README: added a Maintenance scripts section (`diff_locales.sh`, `sync_structure.py`), linked this changelog; changelog sections put in date order and the duplicate 0.2.0 heading merged.
+- Bulgarian backup & restore guide (`docs/bg/backup-restore.md`) brought to parity with the English one.
 
 ## [0.3.2] - 2025-11-30
 ### Changed
